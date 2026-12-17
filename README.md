@@ -1,8 +1,8 @@
 ### Hi, I'm Anu
 
-I'm a mechanical engineer in New York, finishing an MS in Robotics and Mechatronics at NYU Tandon (May 2027). Before school I spent four years as a combat engineer in the Marine Corps. Right now I install and monitor field instruments for a geotechnical engineering firm.
+I'm a mechanical engineer in New York, finishing an MS in Robotics and Mechatronics at NYU Tandon (May 2027). Before school I spent four years as a combat engineer in the Marine Corps. Right now I install and monitor field instruments for a geotechnical engineering firm. I'm passionate about learning more about robotics, especially physical AI and machine learning. I lean more towards the mechanical design side of things but have been very interested to learn more about the software and controls side of robotics. Currently using AI to accelerate learning by doing projects on top of the projects I am working on for school.
 
-Each project README covers the problem I ran into, what I changed, and the result on real hardware or in simulation.
+Each project README covers troubleshooting and tuning on real hardware and in simulation. 
 
 [Portfolio with videos](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/anukumararakurup/)
 
