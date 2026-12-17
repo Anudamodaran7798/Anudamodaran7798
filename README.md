@@ -1,38 +1,22 @@
-# Anu Kumarakurup
+### Hi, I'm Anu
 
-**Robotics & controls engineer · New York**
+I'm a mechanical engineer in New York, finishing an MS in Robotics and Mechatronics at NYU Tandon (May 2027). Before school I spent four years as a combat engineer in the Marine Corps. Right now I install and monitor field instruments for a geotechnical engineering firm.
 
-I build electromechanical systems and test how they behave on the bench. I’m especially interested in the gap between a controller that works in simulation and one that works on hardware.
+Most of what's here started as a class or lab project that didn't work the first time. The READMEs cover what broke and what I changed.
 
-[Portfolio and video demos](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/anukumararakurup/)
+[Portfolio with videos](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/anukumararakurup/)
 
-## Featured projects
-
-<p align="center">
-  <a href="https://github.com/Anudamodaran7798/humanoid-wind-study"><img width="20%" src="https://raw.githubusercontent.com/Anudamodaran7798/humanoid-wind-study/main/preview.jpg" alt="Wind forces on a simulated Unitree G1"></a>
-  <a href="https://github.com/Anudamodaran7798/pneumatic-stewart-platform"><img width="11.4%" src="https://raw.githubusercontent.com/Anudamodaran7798/pneumatic-stewart-platform/main/preview.jpg" alt="The six-cylinder pneumatic Stewart platform with a model car on the moving plate"></a>
-  <a href="https://github.com/Anudamodaran7798/vision-tracking-gimbal"><img width="20.3%" src="https://raw.githubusercontent.com/Anudamodaran7798/vision-tracking-gimbal/main/preview.jpg" alt="Testing the Pixy2 gimbal with a yellow target"></a>
-  <a href="https://github.com/Anudamodaran7798/motionbridge"><img width="23.4%" src="https://raw.githubusercontent.com/Anudamodaran7798/motionbridge/main/preview.jpg" alt="MotionBridge tracking a reach during a game"></a>
-  <a href="https://github.com/Anudamodaran7798/ball-and-beam-balancer"><img width="18.3%" src="https://raw.githubusercontent.com/Anudamodaran7798/ball-and-beam-balancer/main/preview.jpg" alt="Orange ball on the beam during an actuator test"></a>
+<p>
+  <a href="https://github.com/Anudamodaran7798/ball-and-beam-balancer"><img src="https://raw.githubusercontent.com/Anudamodaran7798/ball-and-beam-balancer/main/demo.gif" height="200" alt="Ball-and-beam controller recovering after the ball is pushed"></a>
+  <a href="https://github.com/Anudamodaran7798/vision-tracking-gimbal"><img src="https://raw.githubusercontent.com/Anudamodaran7798/vision-tracking-gimbal/main/demo.gif" height="200" alt="Pixy2 gimbal following a yellow target"></a>
 </p>
 
-**[Humanoid Walking in Wind](https://github.com/Anudamodaran7798/humanoid-wind-study)**  
-I tested two walking policies on a Unitree G1 in MuJoCo. In a steady headwind, the simulated robot fell at an average of **14.6 m/s** with the pretrained policy and **21.9 m/s** with the PPO policy I trained in wind.
+**Start with these**
 
-**[Pneumatic Stewart Platform](https://github.com/Anudamodaran7798/pneumatic-stewart-platform)**  
-I built a six-cylinder motion platform and tested closed-loop control on one cylinder. An Arduino Uno used Hall-effect position feedback to switch two Festo piezo valve assemblies between filling, venting and holding.
+- [**Ball-and-beam balancer**](https://github.com/Anudamodaran7798/ball-and-beam-balancer): the ball kept overshooting the 70 mm target. Two sets of PD gains, gentler inside 50 mm, fixed most of it. Arduino Mega code included.
+- [**Pneumatic Stewart platform**](https://github.com/Anudamodaran7798/pneumatic-stewart-platform): six Festo cylinders from my Hofstra senior design. I got closed-loop position control working on one cylinder using on/off valve commands.
+- [**Vision-tracking gimbal**](https://github.com/Anudamodaran7798/vision-tracking-gimbal): the camera kept twitching even when the target sat still. Hysteresis fixed it: start correcting at 12 px off center, stop at 5.
+- [**MotionBridge**](https://github.com/Anudamodaran7798/motionbridge): a team rehab project for stroke patients. I wired the ESP32 muscle and motion sensors into the Jetson so the games could react to them.
+- [**Humanoid in wind**](https://github.com/Anudamodaran7798/humanoid-wind-study): how much wind can a simulated Unitree G1 take before it falls? About 14.6 m/s with the stock walking policy, 21.9 m/s after PPO training in wind.
 
-**[Vision-Tracking Gimbal](https://github.com/Anudamodaran7798/vision-tracking-gimbal)**  
-The camera kept moving even when the target stood still. I traced the oscillation to the tracking loop and added hysteresis. The mount starts correcting above 12 pixels of predicted error and stops below 5.
-
-**[MotionBridge](https://github.com/Anudamodaran7798/motionbridge)**  
-Our team built four rehabilitation games controlled by arm movement and muscle effort. I connected the ESP32 wearable sensors to a Jetson Orin Nano so the games could respond to a player’s muscle activity and steadiness.
-
-**[Ball-and-Beam Balancer](https://github.com/Anudamodaran7798/ball-and-beam-balancer)**  
-The ball kept overshooting the 70 mm target. I calibrated the infrared sensor and tuned the Arduino’s PD controller to make smaller corrections once the ball came within 50 mm of the target.
-
-**[Explore all nine projects →](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/#projects)**
-
-## Background
-
-I’m finishing an MS in Robotics and Mechatronics at NYU Tandon, expected May 2027. I earned my BS in Mechanical Engineering at Hofstra University in 2025. I work in field instrumentation at Mueser Rutledge Consulting Engineers and previously served four years as a U.S. Marine Corps combat engineer and fire team leader.
+The rest, including OraLyptus (honorable mention, 2025 NIH DEBUT Challenge) and a robot arm I'm building, is on the [portfolio](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/#projects).
