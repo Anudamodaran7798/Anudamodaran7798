@@ -2,7 +2,7 @@
 
 I'm a mechanical engineer in New York, finishing an MS in Robotics and Mechatronics at NYU Tandon (May 2027). Before school I spent four years as a combat engineer in the Marine Corps. Right now I install and monitor field instruments for a geotechnical engineering firm.
 
-Most of what's here started as a class or lab project that didn't work the first time. The READMEs cover what broke and what I changed.
+Each project README covers the problem I ran into, what I changed, and the result on real hardware or in simulation.
 
 [Portfolio with videos](https://anu-kumarakurup-robotics.mortyyy.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/anukumararakurup/)
 
