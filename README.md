@@ -27,8 +27,8 @@ Our team built four games around arm movement and muscle effort. I integrated we
 
 | Project | Engineering question | Inside the repository |
 | --- | --- | --- |
-| [Pneumatic Stewart Platform](https://github.com/Anudamodaran7798/pneumatic-stewart-platform) | How can one of six pneumatic cylinders settle near its target? | Festo parts list and a Python example of single-axis valve control |
-| [Ball-and-Beam Balancer](https://github.com/Anudamodaran7798/ball-and-beam-balancer) | How do you slow the ball before it overshoots? | Wiring diagram, gain pairs and a PD control example |
+| [Pneumatic Stewart Platform](https://github.com/Anudamodaran7798/pneumatic-stewart-platform) | How can one of six pneumatic cylinders settle near its target? | [Arduino Uno sketch](https://github.com/Anudamodaran7798/pneumatic-stewart-platform/blob/main/FestoCylinder/FestoCylinder.ino), cylinder drawing and valve logic tests |
+| [Ball-and-Beam Balancer](https://github.com/Anudamodaran7798/ball-and-beam-balancer) | How do you slow the ball before it overshoots? | [Arduino Mega sketch](https://github.com/Anudamodaran7798/ball-and-beam-balancer/blob/main/BallAndBeam/BallAndBeam.ino), sensor calibration and gain-scheduled PD tests |
 | [RosPug Quadruped](https://github.com/Anudamodaran7798/rospug-quadruped) | Do the joint angles from Isaac Lab match the physical robot? | A worked calibration example using sample poses |
 | [GuidePlay Smart Cane](https://github.com/Anudamodaran7798/guideplay-smart-cane) | How can a cane give immediate feedback during practice? | Original team firmware in C for four exercises |
 | [OraLyptus](https://github.com/Anudamodaran7798/oralyptus) | How evenly does liquid move through a flexible patch? | Prototype notes and a flow calculation using synthetic water trials |
