@@ -17,6 +17,6 @@ I'm looking for hands-on robotics, mechatronics and controls roles in New York. 
 - [**Vision-tracking gimbal**](https://github.com/Anudamodaran7798/vision-tracking-gimbal) — I used separate start and stop thresholds to keep a two-axis mount from twitching when the target stood still. Includes the original Arduino firmware.
 - [**Pneumatic Stewart platform**](https://github.com/Anudamodaran7798/pneumatic-stewart-platform) — I built a six-cylinder platform and tested closed-loop positioning on one cylinder. The reconstructed sketch prints valve requests.
 - [**Humanoid walking in wind**](https://github.com/Anudamodaran7798/humanoid-wind-study) — In simulation, the mean steady headwind speed at which the robot fell rose from 14.6 to 21.9 m/s with the wind-trained policy. We compared five runs per policy.
-- [**MotionBridge**](https://github.com/Anudamodaran7798/motionbridge) — I integrated the ESP32 sensor stream with the Jetson and four rehabilitation games. The example replays synthetic signals.
+- [**MotionBridge**](https://github.com/Anudamodaran7798/motionbridge) — I developed all four rehabilitation games for the Jetson Orin Nano and connected them to the ESP32 sensor stream. The example replays synthetic signals.
 
 The rest, including OraLyptus (honorable mention, 2025 NIH DEBUT Challenge) and a robot arm I'm building, is on the [portfolio](https://anukumarakurup.com/#projects).
